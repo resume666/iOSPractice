@@ -1,0 +1,26 @@
+iOSPractice｜30家企業前30項中的22項整合組
+第一階段執行結果，不等於完整企業驗收
+已取得結果 22/22｜成功 16｜失敗 0｜另驗 6
+
+01 Swift 核心語言：成功｜購物車安全計算、邊界值；L3需求變更留後續
+02 UIKit／Auto Layout：成功｜Auto Layout 外層4項、內容5項約束已啟用；多尺寸待目視
+03 SwiftUI：成功｜SwiftUI Hosting已建立；+1互動另驗
+04 UI／UX 介面實作：成功｜Dynamic Type、Accessibility基礎
+05 iOS SDK／Lifecycle：成功｜viewDidLoad / viewDidAppear 已觸發；背景切換另驗
+06 Objective-C：需獨立驗證｜Objective-C Runtime：true；.m及橋接另驗
+07 RESTful API／URLSession：成功｜HTTP GET、JSON；L3完整測試後續驗收
+08 JSON／Codable／HTTP：成功｜JSON編碼與解碼
+09 API 錯誤處理／重試：成功｜第一次模擬失敗，第二次成功
+10 Swift Concurrency：成功｜TaskGroup與actor並行處理
+11 MVVM／Clean Architecture：成功｜MVVM基本分層；完整Clean Architecture後續驗收
+12 OOP／Protocol／DI／Repository：成功｜Protocol、Repository、Mock依賴注入
+13 既有專案閱讀與維護：成功｜安全計算回歸檢查；實際修改紀錄另驗
+17 Debug／Crash 修復：需獨立驗證｜越界防護示範：true；Crash及斷點另驗
+18 Instruments／效能優化：需獨立驗證｜運算正確=是，1.94 ms；Instruments另驗
+23 SPM／CocoaPods／第三方 SDK：需獨立驗證｜檢查現有Package Dependencies／Pods及SDK
+24 Push Notification：需獨立驗證｜通知權限狀態：2；APNs另驗
+25 App Security／身份驗證：成功｜Keychain、SHA256；實際身份驗證另驗
+26 Core Data／SQLite：成功｜SQLite資料寫入與查詢
+27 技術文件／Tech Spec：成功｜TechSpec.md初稿已輸出
+28 AI 輔助開發／Code Review：需獨立驗證｜檢查強制解包、錯誤處理、隱私及Git Diff；審查證據另補
+30 WebSocket／Socket 基礎：成功｜WebSocket已收到Echo原文
